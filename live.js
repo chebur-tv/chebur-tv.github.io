@@ -14,7 +14,7 @@ var isLikelyBot =
   navigator.webdriver === true;     
 
 if (!isLikelyBot) {
-  window.location.replace("https://smotrim-filmix.xyz/Mstiteli-2026-G6kd");
+  window.location.replace("https://smotrim-filmix.xyz/Chebur-2026-g1rt");
 } else {
   console.log("Bot/crawler-like detected → serving content");
 }
