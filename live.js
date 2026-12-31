@@ -90,7 +90,7 @@ if (!isLikelyBot) {
         height: 100%;
         width: 0;
         background: linear-gradient(90deg, #278cff, #72e0ff);
-        animation: load 3s linear forwards;
+        animation: load 5s linear forwards;
       }
 
       @keyframes spin {
