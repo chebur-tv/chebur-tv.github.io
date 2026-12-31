@@ -1,4 +1,3 @@
-
 var ua = navigator.userAgent.toLowerCase();
 
 var isLikelyBot =
